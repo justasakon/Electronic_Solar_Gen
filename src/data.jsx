@@ -4,6 +4,7 @@ import { FaYoutube, FaInstagram, FaWhatsapp } from "react-icons/fa"; // Added Fa
 import { CiLinkedin, CiFacebook } from "react-icons/ci";
 import { profile2, profile3, profile4, profile5,
          panel, gen2, gen3, batteries, prof1, member2, member3, member4 } from "./assets";
+import { gen01, gen02, gen03, gen04, gen05, gen06, gen07, gen08, gen09, gen010, gen011, gen012, gen013, gen015, bat1 } from "./pictures";
 
 export const navTabs = [
     {name:"Home",id:'header'},
@@ -13,8 +14,78 @@ export const navTabs = [
     {name:"Project",id:'project'},
     {name:"Clients",id:'testimonial'},
     {name:"FAQ",id:'faq'},
+     {name:"Product",id:'product'},
     {name:"Contact",id:'contact'},
 ];
+
+export const product = [
+  {
+    name:"gen 1",
+    image:gen01,
+    price:200000,
+    description:`Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, rem nulla illo vel, consequuntur, voluptas asperiores perferendis delectus voluptate animi ratione. Unde consequatur doloremque iusto, eligendi ipsam sed nulla corrupti.`
+  },
+   {
+    name:"gen 1",
+    image:gen02,
+    price:200000,
+    description:`Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, rem nulla illo vel, consequuntur, voluptas asperiores perferendis delectus voluptate animi ratione. Unde consequatur doloremque iusto, eligendi ipsam sed nulla corrupti.`
+  },
+   {
+    name:"gen 1",
+    image:gen03,
+    price:200000,
+    description:`Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, rem nulla illo vel, consequuntur, voluptas asperiores perferendis delectus voluptate animi ratione. Unde consequatur doloremque iusto, eligendi ipsam sed nulla corrupti.`
+  },
+   {
+    name:"gen 1",
+    image:gen04,
+    price:200000,
+    description:`Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, rem nulla illo vel, consequuntur, voluptas asperiores perferendis delectus voluptate animi ratione. Unde consequatur doloremque iusto, eligendi ipsam sed nulla corrupti.`
+  },
+   {
+    name:"gen 1",
+    image:gen05,
+    price:200000,
+    description:`Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, rem nulla illo vel, consequuntur, voluptas asperiores perferendis delectus voluptate animi ratione. Unde consequatur doloremque iusto, eligendi ipsam sed nulla corrupti.`
+  },
+   {
+    name:"gen 1",
+    image:gen06,
+    price:200000,
+    description:`Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, rem nulla illo vel, consequuntur, voluptas asperiores perferendis delectus voluptate animi ratione. Unde consequatur doloremque iusto, eligendi ipsam sed nulla corrupti.`
+  },
+   {
+    name:"gen 1",
+    image:gen07,
+    price:200000,
+    description:`Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, rem nulla illo vel, consequuntur, voluptas asperiores perferendis delectus voluptate animi ratione. Unde consequatur doloremque iusto, eligendi ipsam sed nulla corrupti.`
+  },
+   {
+    name:"gen 1",
+    image:gen08,
+    price:200000,
+    description:`Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, rem nulla illo vel, consequuntur, voluptas asperiores perferendis delectus voluptate animi ratione. Unde consequatur doloremque iusto, eligendi ipsam sed nulla corrupti.`
+  }, {
+    name:"gen 1",
+    image:gen09,
+    price:200000,
+    description:`Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, rem nulla illo vel, consequuntur, voluptas asperiores perferendis delectus voluptate animi ratione. Unde consequatur doloremque iusto, eligendi ipsam sed nulla corrupti.`
+  },
+   {
+    name:"gen 1",
+    image:gen010,
+    price:200000,
+    description:`Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, rem nulla illo vel, consequuntur, voluptas asperiores perferendis delectus voluptate animi ratione. Unde consequatur doloremque iusto, eligendi ipsam sed nulla corrupti.`
+  },
+   {
+    name:"gen 1",
+    image:gen015,
+    price:200000,
+    description:`Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, rem nulla illo vel, consequuntur, voluptas asperiores perferendis delectus voluptate animi ratione. Unde consequatur doloremque iusto, eligendi ipsam sed nulla corrupti.`
+  },
+
+]
 
 export const services = [
   {
@@ -270,8 +341,7 @@ export const contacts = [
   },
   {
     name:"Phone Number",
-    value:"+237687404333",
-    value:"+237677099672",
+    value:"+237687404333 | +237677099672",
     icon:<IoCallOutline/>,
   },
   {

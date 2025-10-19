@@ -2,11 +2,18 @@
 <html lang="en" style="background: #0A0A0C;">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="./src/assets/solar-skyscraper.png"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>IMAGO-DEL SOLAR GENERATORS</title>
   </head>
   <body>
+    <script>
+      // Set initial theme before React mounts to avoid FOUC
+      try {
+        const theme = localStorage.getItem('site-theme')
+        if (theme === 'day') document.documentElement.classList.add('day-theme')
+      } catch (e){}
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

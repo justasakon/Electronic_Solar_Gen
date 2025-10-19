@@ -1,6 +1,6 @@
 import React from 'react'
 import "./About.css"
-import {company__photo} from "../../assets"
+import {prof1} from "../../assets"
 import {FaCheck} from 'react-icons/fa'
 import {Link} from 'react-scroll'
 
@@ -9,7 +9,7 @@ const About = () => {
     <section id='about'>
         <div className="container">
             <div className="column company_photo">
-                <img src={company__photo} alt="solarix" />
+                <img src={prof1} alt="solarix" />
             </div>
             <div className="column">
                 <h3 className='sub_title'> With 7+ Years Experience</h3>

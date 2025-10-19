@@ -23,6 +23,31 @@ const Navbar = () => {
     window.addEventListener('scroll', handleScroll)
     return () => window.removeEventListener('scroll', handleScroll)
   },[])
+
+  const [isDay, setIsDay] = useState(() => {
+    try {
+      const v = localStorage.getItem('site-theme')
+      return v === 'day'
+    } catch (e) {
+      return false
+    }
+  })
+
+  useEffect(() => {
+    try {
+      if (isDay) {
+        document.body.classList.add('day-theme')
+        localStorage.setItem('site-theme', 'day')
+      } else {
+        document.body.classList.remove('day-theme')
+        localStorage.setItem('site-theme', 'dark')
+      }
+    } catch (e) {}
+  }, [isDay])
+
+  const ToggleTheme = () => {
+    setIsDay(prev => !prev)
+  }
   return (
     <nav className={`navbar ${activeNavbar ? 'active':''}`}>
       {open ? (<div className='sidebar_overlay' 
@@ -54,6 +79,9 @@ const Navbar = () => {
     </div>
     <div className='box'>
       <Link to='contact' className='btn contact_btn'>Get started</Link>
+      <button onClick={ToggleTheme} className='btn contact_btn toggle_btn' aria-pressed={isDay}>
+        {isDay ? 'Light' : ''}
+      </button>
     <div 
     className='icon_container menu_btn' 
      onClick={()=>setOpen(!open)}

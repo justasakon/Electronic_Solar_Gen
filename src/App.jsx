@@ -10,7 +10,8 @@ import ProjectNavigation from "./Components/Project/ProjectNavigation";
 import Testimonials from "./Components/Testimonials";
 import Faq from "./Components/Faq";
 import Contact from "./Components/Contact";
-import Footer from "./Components/Footer"; // Ensure this matches your folder structure
+import Footer from "./Components/Footer"; // Ensure this matches your folder structure 
+import Product from "./Components/product";
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
         <ProjectNavigation />
         <Testimonials />
         <Faq />
+        <Product />
         <Contact />
         <Footer />
 
@@ -35,6 +37,7 @@ function App() {
         <div id="project"></div>
         <div id="testimonial"></div>
         <div id="faq"></div>
+        <div id="product"></div>
         <div id="contact"></div>
       </ErrorBoundary>
     </>

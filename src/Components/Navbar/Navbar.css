@@ -10,7 +10,7 @@
     padding: 20px;
 
 }
-.navbar .active{
+.navbar.active{
     background: var(--color-ui-secondary);
 }
 
@@ -96,7 +96,14 @@
 }
 
 @media (max-width:500px){
-    .navbar .contact_btn{
+    /* Hide only the primary "Get started" button on very small screens,
+       but keep the toggle button visible so users can switch theme on phones */
+    .navbar .contact_btn:not(.toggle_btn){
         display: none;
     }
+}
+
+/* Make toggle text white when the site is in dark theme (no .day-theme on body) */
+body:not(.day-theme) .toggle_btn{
+    color: var(--color-white);
 }

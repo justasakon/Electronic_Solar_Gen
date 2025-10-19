@@ -79,8 +79,14 @@ const Navbar = () => {
     </div>
     <div className='box'>
       <Link to='contact' className='btn contact_btn'>Get started</Link>
-      <button onClick={ToggleTheme} className='btn contact_btn toggle_btn' aria-pressed={isDay}>
-        {isDay ? 'Light' : ''}
+      <button
+        onClick={ToggleTheme}
+        className='btn contact_btn toggle_btn'
+        aria-pressed={isDay}
+        aria-label={isDay ? 'Switch to dark theme' : 'Switch to light theme'}
+        title={isDay ? 'Light theme (click to switch to dark)' : 'Dark theme (click to switch to light)'}
+      >
+        {isDay ? 'Light' : 'Dark'}
       </button>
     <div 
     className='icon_container menu_btn' 

@@ -47,6 +47,8 @@ const Navbar = () => {
 
   const ToggleTheme = () => {
     setIsDay(prev => !prev)
+    // Close mobile menu when toggling theme
+    setOpen(false)
   }
   return (
     <nav className={`navbar ${activeNavbar ? 'active':''}`}>
